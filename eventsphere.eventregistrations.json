@@ -1,0 +1,22 @@
+[{
+  "_id": {
+    "$oid": "68e78f2281189a945cea871b"
+  },
+  "eventId": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "attendeeId": {
+    "$oid": "68b811cc32fdc3a1964507a2"
+  },
+  "status": "registered",
+  "registrationDate": {
+    "$date": "2025-10-09T10:32:02.527Z"
+  },
+  "createdAt": {
+    "$date": "2025-10-09T10:32:02.530Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T10:32:02.530Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,87 @@
+[{
+  "_id": {
+    "$oid": "68e75fae12111c99ef839a93"
+  },
+  "eventId": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "title": "Introduction to AI",
+  "description": "djvkasdvcdsnvc kjbvckjadsfcvckjds,cv vkcjxnvnkjdscx bjkvkjxcv",
+  "type": "session",
+  "startTime": {
+    "$date": "2025-10-15T09:00:00.000Z"
+  },
+  "endTime": {
+    "$date": "2025-10-15T12:00:00.000Z"
+  },
+  "location": "1st floor Room # 106",
+  "speaker": "Sir Mujeeb",
+  "capacity": 50,
+  "registeredAttendees": [],
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T07:09:34.903Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T07:09:34.903Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8739"
+  },
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "title": "Ignite Your Sales: Master the Art of Cold Calling",
+  "description": "sdnfkjcjskjcvkcxv vnksjdjxilvcjdslxc hvijsdxlvlsk,xz ihvi xjcjvlk cx jvlcxivd zc iuvfdocxvlidkczx idvjiadfcvx,  kdfvildxcv",
+  "type": "session",
+  "startTime": {
+    "$date": "2025-10-20T09:37:00.000Z"
+  },
+  "endTime": {
+    "$date": "2025-10-20T13:40:00.000Z"
+  },
+  "location": "Room 5",
+  "speaker": "Ahmed Raza",
+  "capacity": 40,
+  "registeredAttendees": [],
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.589Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.589Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea873a"
+  },
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "title": "Innovate for Growth: Strategies for Future-Proofing Your Business",
+  "description": "vkadkvkjdsjvcklcjsdkx dnvckljxc bjkfa;dslceidflk  ijdfoka;dsfjcldas ojvkadsjclads kjfo;ka;dsfjcae;ws jhfjkdhskfjlkae uhufpewodfcberakdf hdufvhaeidsfcasxz hficdsan",
+  "type": "session",
+  "startTime": {
+    "$date": "2025-10-20T14:00:00.000Z"
+  },
+  "endTime": {
+    "$date": "2025-10-20T15:30:00.000Z"
+  },
+  "location": "Room 27",
+  "speaker": "Ali SHer",
+  "capacity": 45,
+  "registeredAttendees": [],
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.589Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.589Z"
+  }
+}]

@@ -1,0 +1,41 @@
+[{
+  "_id": {
+    "$oid": "68e765dcdeec6228f15d5f9c"
+  },
+  "eventId": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "exhibitorId": {
+    "$oid": "68c123ff3452eb0f32d95048"
+  },
+  "status": "approved",
+  "companyName": "Tech Solutions ",
+  "description": "HFDKSFKHKADSJFAKDSFC DSJKFJKCADSFBCJDS JDSFHIO JDFHIUEDOFUVREGD HVKADSVBKDS DVJCKSJFCJDSAXC  JVICLDSKLXFJVC",
+  "products": [
+    "VJIDSXF",
+    "vdgaszfcsdx",
+    "dfdkjhv"
+  ],
+  "expectedAttendees": 40,
+  "specialRequirements": "dkfhdsflkadsxZ fnldsjfkcads, kldfnkadnskfvczjk lmnfvkladscx",
+  "applicationDate": {
+    "$date": "2025-10-09T07:35:56.807Z"
+  },
+  "createdAt": {
+    "$date": "2025-10-09T07:35:56.809Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T07:49:32.012Z"
+  },
+  "__v": 0,
+  "assignedBoothId": {
+    "$oid": "68e75fae12111c99ef839a90"
+  },
+  "adminNotes": "We are thrilled to work with you",
+  "reviewedAt": {
+    "$date": "2025-10-09T07:49:32.012Z"
+  },
+  "reviewedBy": {
+    "$oid": "68b81bc6246d61ac8b688f39"
+  }
+}]

@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "68b811cc32fdc3a1964507a2"
+  },
+  "fullName": "Arman",
+  "userName": "arman555",
+  "email": "arman@gmail.com",
+  "passwordHash": "$2b$10$8f8IicJiX2alXz1frabh5OpQ.n4WFsDnsinL9MOHMlt1ET7rxFVUe",
+  "role": "attendee",
+  "attendeeType": "student",
+  "createdAt": {
+    "$date": "2025-09-03T10:00:44.820Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T09:29:58.813Z"
+  },
+  "__v": 0,
+  "profileImageUrl": "/uploads/images/image-1756978198794-260920718.png"
+},
+{
+  "_id": {
+    "$oid": "68b81bc6246d61ac8b688f39"
+  },
+  "fullName": "Asim sharif",
+  "userName": "asim.15",
+  "email": "asim@gmail.com",
+  "passwordHash": "$2b$10$2XOdqjn1m61iA5MOKZZgg.8zrIjt5OrM1T8djm7WWZrBL0daAQ1ee",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-09-03T10:43:18.474Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T10:43:18.474Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b86934aba4b51297d6c5d5"
+  },
+  "fullName": "Nabeel Ahmed",
+  "userName": "nabeel_ad",
+  "email": "nabeel@gmail.com",
+  "passwordHash": "$2b$10$N7ZmTJFt7.z0VB8NIKXjcegPF.WRqu3SlPGCAZXsaaNAIt2E84ioi",
+  "role": "organization",
+  "organizationName": "HBL Konnect",
+  "createdAt": {
+    "$date": "2025-09-03T16:13:40.394Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T09:15:50.696Z"
+  },
+  "__v": 0,
+  "organizationLogoUrl": "/uploads/images/image-1756977350671-410590923.jpg"
+},
+{
+  "_id": {
+    "$oid": "68c121a73452eb0f32d94fbb"
+  },
+  "fullName": "Ahmed Khan",
+  "userName": "ahmed_khan12",
+  "email": "ahmed@gmail.com",
+  "passwordHash": "$2b$10$jEYCNrn9ljczN7E.KoX9f.ueURjBQ9wP2HTgsdpx74ZvtQROfv8KO",
+  "role": "attendee",
+  "attendeeType": "other",
+  "createdAt": {
+    "$date": "2025-09-10T06:58:47.174Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-10T06:58:47.174Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c123ff3452eb0f32d95048"
+  },
+  "fullName": "Ahsan Ali",
+  "userName": "ahsan_ali",
+  "email": "ahsan@gmail.com",
+  "passwordHash": "$2b$10$PRKLlXpO0vwD/k522lgHJ.iwgb.3/VeXSgf4G41f5/QkLFPBelysC",
+  "role": "organization",
+  "organizationName": "Tech Solutions ",
+  "createdAt": {
+    "$date": "2025-09-10T07:08:47.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-10T07:08:47.640Z"
+  },
+  "__v": 0
+}]

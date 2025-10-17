@@ -1,0 +1,600 @@
+[{
+  "_id": {
+    "$oid": "68babbeba8a7a545968ce6d5"
+  },
+  "boothNumber": "B001",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68babbeba8a7a545968ce6d2"
+  },
+  "description": "",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-05T10:31:07.980Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68babbfaa8a7a545968ce6e1"
+  },
+  "boothNumber": "B001",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68babbfaa8a7a545968ce6de"
+  },
+  "description": "",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-05T10:31:22.243Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68bd398bfc947f35060adff1"
+  },
+  "boothNumber": "B001",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": false,
+  "eventId": {
+    "$oid": "68bd398bfc947f35060adfee"
+  },
+  "description": "",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-07T07:51:39.387Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  },
+  "assignedTo": {
+    "$oid": "68bd8c29014ef038fe4c915b"
+  }
+},
+{
+  "_id": {
+    "$oid": "68bd398bfc947f35060adff2"
+  },
+  "boothNumber": "B002",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68bd398bfc947f35060adfee"
+  },
+  "description": "",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-07T07:51:39.387Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c00919864299a1bf875ea7"
+  },
+  "boothNumber": "B001",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c00919864299a1bf875ea4"
+  },
+  "description": "Premium engine components for high-performance vehicles. Featuring advanced crankshafts, camshafts, and turbocharger systems designed for durability and efficiency. Live product demonstrations and technical consultations available at our booth.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T11:01:45.132Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c00931864299a1bf875eb5"
+  },
+  "boothNumber": "B001",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c00931864299a1bf875eb2"
+  },
+  "description": "Premium engine components for high-performance vehicles. Featuring advanced crankshafts, camshafts, and turbocharger systems designed for durability and efficiency. Live product demonstrations and technical consultations available at our booth.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T11:02:09.559Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c00c6d5c290a4b8a1ff42c"
+  },
+  "boothNumber": "B001",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c00c6d5c290a4b8a1ff429"
+  },
+  "description": "VJKDVKDNXLVDADSNVS",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T11:15:57.687Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c00c6d5c290a4b8a1ff42d"
+  },
+  "boothNumber": "B002",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c00c6d5c290a4b8a1ff429"
+  },
+  "description": "vbdbcxjvnj;kzxcv ",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T11:15:57.687Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea3d"
+  },
+  "boothNumber": "B001",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": false,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Premium engine components for high-performance vehicles. Featuring advanced crankshafts, camshafts, and turbocharger systems designed for durability and efficiency. Live product demonstrations and technical consultations available at our booth.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T13:09:06.686Z"
+  },
+  "assignedTo": {
+    "$oid": "68e66272ee004d2df14fb86d"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea3e"
+  },
+  "boothNumber": "B002",
+  "size": "large",
+  "price": 1000,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Specialized fuel injection systems and performance tuning solutions for modern engines. Discover advanced fuel pumps, injectors, and ECU remapping services to maximize efficiency and power. On-site experts available for consultations.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea3f"
+  },
+  "boothNumber": "B003",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "High-quality engine cooling and lubrication solutions to ensure optimal performance. Featuring advanced radiators, oil coolers, and premium engine oils for maximum durability. Expert advice and product demonstrations available at our booth.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea40"
+  },
+  "boothNumber": "B004",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Explore advanced exhaust systems designed for superior performance and emission control. Featuring stainless steel headers, catalytic converters, and high-flow mufflers. Live demonstrations and customization options available",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea41"
+  },
+  "boothNumber": "B005",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Premium ignition components for smooth and efficient engine performance. Discover spark plugs, ignition coils, and electronic ignition systems from top manufacturers. Expert technicians available for guidance.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea42"
+  },
+  "boothNumber": "B006",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Boost your engine's power with our latest turbochargers and supercharger kits. Learn about installation, tuning, and performance benefits from our on-site experts. Special offers on complete kits",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea43"
+  },
+  "boothNumber": "B007",
+  "size": "small",
+  "price": 500,
+  "isAvailable": false,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "High-performance transmission components for manual and automatic vehicles. Featuring clutch kits, gear sets, and transmission fluids for maximum efficiency. Free technical advice and installation tips.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T12:50:45.315Z"
+  },
+  "assignedTo": {
+    "$oid": "68e65e25a3b33063584e9973"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea44"
+  },
+  "boothNumber": "B008",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Cutting-edge engine management electronics, including sensors, ECUs, and diagnostic tools. Improve accuracy and performance with our advanced technology solutions. Live demos and consultations available.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea45"
+  },
+  "boothNumber": "B009",
+  "size": "large",
+  "price": 1000,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Upgrade your vehicle's airflow with premium air intake systems, filters, and induction kits. Designed for increased horsepower and fuel efficiency. Product comparisons and expert guidance provided.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea46"
+  },
+  "boothNumber": "B010",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "description": "Durable engine mounts and hardware solutions for enhanced stability and reduced vibration. Featuring OEM-quality parts and performance-grade upgrades. Technical support and product samples available.",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.484Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-08T07:21:45.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e75fae12111c99ef839a8f"
+  },
+  "boothNumber": "B001",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "description": "JBCJSKCKSDKJXVKJX",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T07:09:34.887Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T07:09:34.887Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e75fae12111c99ef839a90"
+  },
+  "boothNumber": "B002",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": false,
+  "eventId": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "description": "vjcjvlcxvlcxvncx",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T07:09:34.887Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T07:35:56.812Z"
+  },
+  "assignedTo": {
+    "$oid": "68e765dcdeec6228f15d5f9c"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e75fae12111c99ef839a91"
+  },
+  "boothNumber": "B003",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "description": "NVJDSKLVJLSDX",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T07:09:34.888Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T07:09:34.888Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8731"
+  },
+  "boothNumber": "B001",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "dfkjvdklvljvclxz",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8732"
+  },
+  "boothNumber": "B002",
+  "size": "small",
+  "price": 500,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "jdfgvidfilgv",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8733"
+  },
+  "boothNumber": "B003",
+  "size": "large",
+  "price": 1000,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "GNVKDSJFGCVL KFGB",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8734"
+  },
+  "boothNumber": "B004",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "kfgviojdvadl",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8735"
+  },
+  "boothNumber": "B005",
+  "size": "large",
+  "price": 1000,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "VKDCVLZXL VNLDZX",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8736"
+  },
+  "boothNumber": "B006",
+  "size": "medium",
+  "price": 700,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "VKLXCJVIODCXLV",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea8737"
+  },
+  "boothNumber": "B007",
+  "size": "large",
+  "price": 1000,
+  "isAvailable": true,
+  "eventId": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "description": "FVMDLJVLADZ VJDCOLV",
+  "amenities": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:39:49.580Z"
+  }
+}]

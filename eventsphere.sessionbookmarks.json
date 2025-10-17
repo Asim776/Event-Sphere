@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "68e78f2f81189a945cea8725"
+  },
+  "sessionId": {
+    "$oid": "68e75fae12111c99ef839a93"
+  },
+  "attendeeId": {
+    "$oid": "68b811cc32fdc3a1964507a2"
+  },
+  "bookmarkedAt": {
+    "$date": "2025-10-09T10:32:15.340Z"
+  },
+  "createdAt": {
+    "$date": "2025-10-09T10:32:15.341Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T10:32:15.341Z"
+  },
+  "__v": 0
+}]

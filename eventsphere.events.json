@@ -1,0 +1,181 @@
+[{
+  "_id": {
+    "$oid": "68c01a9ec92b21c6f813ea3a"
+  },
+  "title": "Cars Engine Info",
+  "description": "An exclusive automotive expo showcasing the latest innovations in car engine components, performance upgrades, and sustainable technologies. Explore premium engine parts, meet leading manufacturers, and discover cutting-edge solutions for modern vehicles",
+  "theme": "Advancing Performance and Efficiency",
+  "location": {
+    "venue": "Expo Center",
+    "address": "Gulshan Road",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "coordinates": {
+      "lat": 0,
+      "lng": 0
+    }
+  },
+  "startDate": {
+    "$date": "2025-09-10T07:10:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-09-11T07:10:00.000Z"
+  },
+  "organizer": {
+    "name": "Asim sharif",
+    "email": "asim@gmail.com",
+    "phone": "03142242178",
+    "website": "http://localhost:3000/"
+  },
+  "category": "Technology",
+  "tags": [
+    "Cars",
+    "CarsLover",
+    "Engines",
+    "Mechanics",
+    "WorkRate"
+  ],
+  "capacity": 30,
+  "currentAttendees": 0,
+  "ticketPrice": 0,
+  "currency": "USD",
+  "image": "/uploads/images/image-1757419957997-736252511.jpeg",
+  "status": "draft",
+  "features": {
+    "hasNetworking": false,
+    "hasExhibitors": false,
+    "hasSessions": true,
+    "hasWorkshops": true,
+    "hasCatering": false
+  },
+  "isPublished": false,
+  "createdBy": {
+    "$oid": "68b81bc6246d61ac8b688f39"
+  },
+  "createdAt": {
+    "$date": "2025-09-09T12:16:30.477Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-10T07:09:15.265Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e75fae12111c99ef839a8c"
+  },
+  "title": "Tech Innovation Conference",
+  "description": "jkdfkvdc vncvkzxcv kvnknzcxvndnkzxcvn  klcxnvklzcxnv  vnk'lxcvzxlczv nvjncxzxlvnkzcx knvklzxcvmnzxkcnv kvnkcxlnv ",
+  "theme": "the central, cohesive idea that guides an event's tone, atmosphere, and overall experience, influencing elements like decor, entertainment, and even the menu",
+  "location": {
+    "venue": "PC Hotel",
+    "address": "Chandrigar Rd",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "coordinates": {
+      "lat": 0,
+      "lng": 0
+    }
+  },
+  "startDate": {
+    "$date": "2025-10-15T06:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-10-15T16:00:00.000Z"
+  },
+  "organizer": {
+    "name": "Asim sharif",
+    "email": "asim@gmail.com",
+    "phone": ""
+  },
+  "category": "Technology",
+  "tags": [
+    "kfdh",
+    "jvhjksdcx",
+    "vjmcx"
+  ],
+  "capacity": 200,
+  "currentAttendees": 0,
+  "ticketPrice": 0,
+  "currency": "USD",
+  "image": "/uploads/images/image-1759993492954-714179587.jpeg",
+  "status": "published",
+  "features": {
+    "hasNetworking": false,
+    "hasExhibitors": false,
+    "hasSessions": false,
+    "hasWorkshops": false,
+    "hasCatering": false
+  },
+  "isPublished": true,
+  "createdBy": {
+    "$oid": "68b81bc6246d61ac8b688f39"
+  },
+  "createdAt": {
+    "$date": "2025-10-09T07:09:34.848Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T09:31:18.548Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68e7ad1581189a945cea872e"
+  },
+  "title": "New EVnet",
+  "description": "jdsgodolcgjvdfjgv dfkgvldfjgovodv kdglidjfgjds kjgierjgtpedf gvij kfgvdfjgvfd kgnfdngv kngvkdfsx",
+  "theme": "New Theme",
+  "location": {
+    "venue": "Maskan Venue",
+    "address": "Maskan Chorangik",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "coordinates": {
+      "lat": 0,
+      "lng": 0
+    }
+  },
+  "startDate": {
+    "$date": "2025-10-20T04:01:00.000Z"
+  },
+  "endDate": {
+    "$date": "2025-10-20T16:30:00.000Z"
+  },
+  "organizer": {
+    "name": "Asim sharif",
+    "email": "asim@gmail.com",
+    "phone": ""
+  },
+  "category": "Business",
+  "tags": [
+    "fjnckd",
+    "klvhkd",
+    ",mvdklcx",
+    "lvjcbv"
+  ],
+  "capacity": 200,
+  "currentAttendees": 0,
+  "ticketPrice": 0,
+  "currency": "USD",
+  "image": "/uploads/images/image-1760013070834-611076567.jpeg",
+  "status": "draft",
+  "features": {
+    "hasNetworking": false,
+    "hasExhibitors": false,
+    "hasSessions": false,
+    "hasWorkshops": false,
+    "hasCatering": false
+  },
+  "isPublished": false,
+  "createdBy": {
+    "$oid": "68b81bc6246d61ac8b688f39"
+  },
+  "createdAt": {
+    "$date": "2025-10-09T12:39:49.570Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-09T12:40:02.468Z"
+  },
+  "__v": 0
+}]
